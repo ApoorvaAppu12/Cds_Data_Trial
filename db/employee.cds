@@ -1,4 +1,4 @@
-namespace Cds_Data_Trial; 
+namespace Cds_Data_Trial.Employee; 
 using {cuid,managed} from '@sap/cds/common';
 entity Employee: cuid,managed {
      firstName: String(20);
@@ -7,8 +7,6 @@ entity Employee: cuid,managed {
      department: String(50);
      jobTitle: String(50);
      hireDate: Date;
-    
-    
     addresses : Composition of many EmployeeAddress
         on addresses.parent = $self;
 

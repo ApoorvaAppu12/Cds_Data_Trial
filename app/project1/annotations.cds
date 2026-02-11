@@ -139,33 +139,38 @@ annotate service.Employee with @(
         Data : [
             {
                 $Type : 'UI.DataField',
-                Value : addresses.city,
-                Label : 'City',
+                Value : additionalInfo.bloodGroup,
+                Label : 'bloodGroup',
             },
             {
                 $Type : 'UI.DataField',
-                Value : addresses.country,
-                Label : 'country',
+                Value : additionalInfo.dateOfBirth,
+                Label : 'dateOfBirth',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : additionalInfo.emergencyContact,
+                Label : 'emergencyContact',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : additionalInfo.gender,
+                Label : 'gender',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : additionalInfo.maritalStatus,
+                Label : 'maritalStatus',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : additionalInfo.nationality,
+                Label : 'nationality',
             },
             {
                 $Type : 'UI.DataField',
                 Value : addresses.phoneNumber,
                 Label : 'phoneNumber',
-            },
-            {
-                $Type : 'UI.DataField',
-                Value : addresses.postalCode,
-                Label : 'postalCode',
-            },
-            {
-                $Type : 'UI.DataField',
-                Value : addresses.region,
-                Label : 'region',
-            },
-            {
-                $Type : 'UI.DataField',
-                Value : addresses.streetName,
-                Label : 'streetName',
             },
         ],
     },
@@ -183,9 +188,59 @@ annotate service.EmployeeAddress with @(
     UI.FieldGroup #GeneralInformation : {
         $Type : 'UI.FieldGroupType',
         Data : [
+            {
+                $Type : 'UI.DataField',
+                Value : city,
+                Label : 'city',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : country,
+                Label : 'country',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : postalCode,
+                Label : 'postalCode',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : region,
+                Label : 'region',
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : streetName,
+                Label : 'streetName',
+            },
         ],
     },
     UI.LineItem #EmployeeAdress : [
+        {
+            $Type : 'UI.DataField',
+            Value : city,
+            Label : 'city',
+        },
+        {
+            $Type : 'UI.DataField',
+            Value : country,
+            Label : 'country',
+        },
+        {
+            $Type : 'UI.DataField',
+            Value : postalCode,
+            Label : 'postalCode',
+        },
+        {
+            $Type : 'UI.DataField',
+            Value : region,
+            Label : 'region',
+        },
+        {
+            $Type : 'UI.DataField',
+            Value : streetName,
+            Label : 'streetName',
+        },
     ],
 );
 

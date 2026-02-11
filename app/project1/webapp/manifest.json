@@ -49,7 +49,8 @@
       "libs": {
         "sap.m": {},
         "sap.ui.core": {},
-        "sap.fe.templates": {}
+        "sap.fe.templates": {},
+        "sap.f": {}
       }
     },
     "contentDensities": {
@@ -81,22 +82,37 @@
       "css": []
     },
     "routing": {
-      "config": {},
+      "config": {
+        "flexibleColumnLayout": {
+          "defaultTwoColumnLayoutType": "TwoColumnsMidExpanded",
+          "defaultThreeColumnLayoutType": "ThreeColumnsMidExpanded"
+        },
+        "routerClass": "sap.f.routing.Router"
+      },
       "routes": [
         {
           "pattern": ":?query:",
           "name": "EmployeeList",
-          "target": "EmployeeList"
+          "target": [
+            "EmployeeList"
+          ]
         },
         {
           "pattern": "Employee({key}):?query:",
           "name": "EmployeeObjectPage",
-          "target": "EmployeeObjectPage"
+          "target": [
+            "EmployeeList",
+            "EmployeeObjectPage"
+          ]
         },
         {
           "pattern": "Employee({key})/addresses({key2}):?query:",
           "name": "EmployeeAddressObjectPage",
-          "target": "EmployeeAddressObjectPage"
+          "target": [
+            "EmployeeList",
+            "EmployeeObjectPage",
+            "EmployeeAddressObjectPage"
+          ]
         }
       ],
       "targets": {
@@ -116,7 +132,9 @@
                 }
               }
             }
-          }
+          },
+          "controlAggregation": "beginColumnPages",
+          "contextPattern": ""
         },
         "EmployeeObjectPage": {
           "type": "Component",
@@ -134,7 +152,9 @@
                 }
               }
             }
-          }
+          },
+          "controlAggregation": "midColumnPages",
+          "contextPattern": "/Employee({key})"
         },
         "EmployeeAddressObjectPage": {
           "type": "Component",
@@ -145,9 +165,17 @@
               "editableHeaderContent": false,
               "contextPath": "/Employee/addresses"
             }
-          }
+          },
+          "controlAggregation": "endColumnPages",
+          "contextPattern": "/Employee({key})/addresses({key2})"
         }
       }
+    },
+    "rootView": {
+      "viewName": "sap.fe.templates.RootContainer.view.Fcl",
+      "type": "XML",
+      "async": true,
+      "id": "appRootView"
     }
   },
   "sap.fiori": {

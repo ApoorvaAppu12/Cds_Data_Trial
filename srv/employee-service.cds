@@ -1,4 +1,4 @@
-using { Cds_Data_Trial as emp } from '../db/employee';
+using { Cds_Data_Trial.Employee as emp } from '../db/employee';
 
 service EmployeeService @(requires:'any') {
 
