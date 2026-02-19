@@ -13,11 +13,11 @@
     "sourceTemplate": {
       "id": "@sap/generator-fiori:lrop",
       "version": "1.20.2",
-      "toolsId": "51360f81-e42b-465a-8a65-5254fd35a788"
+      "toolsId": "6a64f2ca-b65b-425a-a46e-7306808d73f9"
     },
     "dataSources": {
       "mainService": {
-        "uri": "/odata/v4/EmployeeService/",
+        "uri": "/odata/v4/BoardGamesHandler/",
         "type": "OData",
         "settings": {
           "annotations": [],
@@ -49,8 +49,7 @@
       "libs": {
         "sap.m": {},
         "sap.ui.core": {},
-        "sap.fe.templates": {},
-        "sap.f": {}
+        "sap.fe.templates": {}
       }
     },
     "contentDensities": {
@@ -82,100 +81,57 @@
       "css": []
     },
     "routing": {
-      "config": {
-        "flexibleColumnLayout": {
-          "defaultTwoColumnLayoutType": "TwoColumnsMidExpanded",
-          "defaultThreeColumnLayoutType": "ThreeColumnsMidExpanded"
-        },
-        "routerClass": "sap.f.routing.Router"
-      },
+      "config": {},
       "routes": [
         {
           "pattern": ":?query:",
-          "name": "EmployeeList",
-          "target": [
-            "EmployeeList"
-          ]
+          "name": "FilesList",
+          "target": "FilesList"
         },
         {
-          "pattern": "Employee({key}):?query:",
-          "name": "EmployeeObjectPage",
-          "target": [
-            "EmployeeList",
-            "EmployeeObjectPage"
-          ]
-        },
-        {
-          "pattern": "Employee({key})/addresses({key2}):?query:",
-          "name": "EmployeeAddressObjectPage",
-          "target": [
-            "EmployeeList",
-            "EmployeeObjectPage",
-            "EmployeeAddressObjectPage"
-          ]
+          "pattern": "Files({key}):?query:",
+          "name": "FilesObjectPage",
+          "target": "FilesObjectPage"
         }
       ],
       "targets": {
-        "EmployeeList": {
+        "FilesList": {
           "type": "Component",
-          "id": "EmployeeList",
+          "id": "FilesList",
           "name": "sap.fe.templates.ListReport",
           "options": {
             "settings": {
-              "contextPath": "/Employee",
+              "contextPath": "/Files",
               "variantManagement": "Page",
               "navigation": {
-                "Employee": {
+                "Files": {
                   "detail": {
-                    "route": "EmployeeObjectPage"
+                    "route": "FilesObjectPage"
+                  }
+                }
+              },
+              "controlConfiguration": {
+                "@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "ResponsiveTable"
                   }
                 }
               }
             }
-          },
-          "controlAggregation": "beginColumnPages",
-          "contextPattern": ""
+          }
         },
-        "EmployeeObjectPage": {
+        "FilesObjectPage": {
           "type": "Component",
-          "id": "EmployeeObjectPage",
+          "id": "FilesObjectPage",
           "name": "sap.fe.templates.ObjectPage",
           "options": {
             "settings": {
               "editableHeaderContent": false,
-              "contextPath": "/Employee",
-              "navigation": {
-                "addresses": {
-                  "detail": {
-                    "route": "EmployeeAddressObjectPage"
-                  }
-                }
-              }
+              "contextPath": "/Files"
             }
-          },
-          "controlAggregation": "midColumnPages",
-          "contextPattern": "/Employee({key})"
-        },
-        "EmployeeAddressObjectPage": {
-          "type": "Component",
-          "id": "EmployeeAddressObjectPage",
-          "name": "sap.fe.templates.ObjectPage",
-          "options": {
-            "settings": {
-              "editableHeaderContent": false,
-              "contextPath": "/Employee/addresses"
-            }
-          },
-          "controlAggregation": "endColumnPages",
-          "contextPattern": "/Employee({key})/addresses({key2})"
+          }
         }
       }
-    },
-    "rootView": {
-      "viewName": "sap.fe.templates.RootContainer.view.Fcl",
-      "type": "XML",
-      "async": true,
-      "id": "appRootView"
     }
   },
   "sap.fiori": {

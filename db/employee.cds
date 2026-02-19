@@ -1,7 +1,7 @@
 namespace Cds_Data_Trial.Employee; 
 using {cuid,managed} from '@sap/cds/common';
 entity Employee: cuid,managed {
-     firstName: String(20);
+     firstName: String(20);     
      lastName: String(20) @mandatory;
      email: String(50);
      department: String(50);

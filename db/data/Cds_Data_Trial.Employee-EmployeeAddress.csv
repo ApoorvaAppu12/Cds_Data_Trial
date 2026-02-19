@@ -1,0 +1,4 @@
+streetName,city,region,country,postalCode,phoneNumber,parent_ID
+123 Maple Street,New York,NY,USA,10001,2125551234,7cdc9c24-8399-4c8c-9441-7720acc1ec7d
+456 Oak Avenue,Los Angeles,CA,USA,90001,3105552345,ae36c8e3-7a2a-44dc-995c-0b794bbf01ce
+789 Pine Road,Toronto,ON,Canada,M5V1K4,4165553456,93871685-36fb-4ca1-989f-301ef86fcd23

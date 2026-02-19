@@ -8,9 +8,9 @@ sap.ui.define(['sap/fe/test/ObjectPage'], function(ObjectPage) {
 
     return new ObjectPage(
         {
-            appId: 'myspace.project1',
-            componentId: 'EmployeeObjectPage',
-            contextPath: '/Employee'
+            appId: 'myspace.fileupload',
+            componentId: 'FilesObjectPage',
+            contextPath: '/Files'
         },
         CustomPageDefinitions
     );

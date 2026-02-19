@@ -1,0 +1,4 @@
+gender,dateOfBirth,bloodGroup,emergencyContact,nationality,maritalStatus,parent_ID
+Male,1990-05-14,O+,9876543210,American,Single,ae36c8e3-7a2a-44dc-995c-0b794bbf01ce
+Female,1988-11-23,A+,8765432109,American,Married,93871685-36fb-4ca1-989f-301ef86fcd23
+Male,1992-07-09,B+,7654321098,Canadian,Single,7cdc9c24-8399-4c8c-9441-7720acc1ec7d

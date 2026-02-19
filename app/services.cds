@@ -6,3 +6,8 @@ using from './browse/fiori-service';
 using from './admin-books/fiori-service';
 
 using from './project1/annotations';
+using from '../srv/employee-service';
+
+using from './file-upload/annotations';
+
+using from './project1/annotations';

@@ -1,5 +1,10 @@
 {
   "requires": {
-    "db": "hana"
+    "[production]": {
+      "auth": "xsuaa"
+    },
+    "destinations": true,
+    "html5-repo": true,
+    "workzone": true
   }
 }

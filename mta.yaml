@@ -49,9 +49,23 @@ modules:
       - myspaceproject1.zip
       name: myspaceproject1
       target-path: resources/
+    - artifacts:
+      - myspacefileupload.zip
+      name: myspacefileupload
+      target-path: resources/
 - name: myspaceproject1
   type: html5
   path: app/project1
+  build-parameters:
+    build-result: dist
+    builder: custom
+    commands:
+    - npm install
+    - npm run build:cf
+    supported-platforms: []
+- name: myspacefileupload
+  type: html5
+  path: app/file-upload
   build-parameters:
     build-result: dist
     builder: custom

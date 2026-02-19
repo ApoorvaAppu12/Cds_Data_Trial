@@ -6,27 +6,44 @@
   "repository": "<Add your repository here>",
   "devDependencies": {
     "@sap/cds-dk": "^9.5.0",
-    "rimraf": "^5.0.5",
-    "mbt": "^1.2.29"
+    "cds-plugin-ui5": "^0.13.0",
+    "mbt": "^1.2.29",
+    "rimraf": "^5.0.5"
   },
   "cds": {
     "requires": {
       "db": {
-        "kind": "hana",
+        "kind": "sqlite",
         "model": "db/schema"
       }
     }
   },
+  "plugins": {
+    "ui5": {
+      "apps": {
+        "file-upload": {
+          "path": "app/file-upload"
+        }
+      }
+    }
+  },
   "dependencies": {
+    "@cap-js/sqlite": "^2.1.3",
     "@sap/cds": "^9.7.1",
     "@sap/hana-client": "^2.27.23"
   },
   "sapux": [
+    "app/file-upload",
     "app/project1"
   ],
+  "workspaces": [
+    "app/file-upload"
+  ],
   "scripts": {
+    "watch-file-upload": "cds watch --open myspace.fileupload/index.html?sap-ui-xx-viewCache=false --livereload false",
     "undeploy": "cf undeploy Cds_Data_Trial --delete-services --delete-service-keys --delete-service-brokers",
     "build": "rimraf resources mta_archives && mbt build --mtar archive",
     "deploy": "cf deploy mta_archives/archive.mtar --retries 1"
   }
 }
+ 

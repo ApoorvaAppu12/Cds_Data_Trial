@@ -1,0 +1,4 @@
+ID,firstName,lastName,email,department,jobTitle,hireDate
+ae36c8e3-7a2a-44dc-995c-0b794bbf01ce,John,Smith,john.smith@company.com,IT,Software Engineer,2021-03-15
+93871685-36fb-4ca1-989f-301ef86fcd23,Sarah,Johnson,sarah.johnson@company.com,HR,HR Manager,2019-07-22
+7cdc9c24-8399-4c8c-9441-7720acc1ec7d,Michael,Brown,michael.brown@company.com,Finance,Accountant,2020-11-05

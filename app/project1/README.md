@@ -1,13 +1,13 @@
 ## Application Details
 |               |
 | ------------- |
-|**Generation Date and Time**<br>Tue Feb 10 2026 13:28:54 GMT+0000 (Coordinated Universal Time)|
+|**Generation Date and Time**<br>Mon Feb 16 2026 07:39:12 GMT+0000 (Coordinated Universal Time)|
 |**App Generator**<br>SAP Fiori Application Generator|
 |**App Generator Version**<br>1.20.2|
 |**Generation Platform**<br>SAP Business Application Studio|
 |**Template Used**<br>List Report Page V4|
 |**Service Type**<br>Local CAP|
-|**Service URL**<br>http://localhost:4004/odata/v4/EmployeeService/|
+|**Service URL**<br>http://localhost:4004/odata/v4/BoardGamesHandler/|
 |**Module Name**<br>project1|
 |**Application Title**<br>App Title|
 |**Namespace**<br>my_space|
@@ -15,8 +15,7 @@
 |**UI5 Version**<br>1.144.1|
 |**Enable TypeScript**<br>False|
 |**Add Eslint configuration**<br>False|
-|**Main Entity**<br>Employee|
-|**Navigation Entity**<br>addresses|
+|**Main Entity**<br>Files|
 
 ## project1
 

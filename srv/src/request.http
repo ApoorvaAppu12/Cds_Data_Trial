@@ -1,0 +1,13 @@
+POST http://localhost:8080/odata/v4/EmployeeService/Employee
+Content-Type: application/json
+ 
+{
+  "firstName":"aishu",
+  "lastName": "c",
+  "email":"aish@gmail.com",
+  "department":"finance",
+"jobTitle":"Accountant",
+"hireDate":"2025-11-10"
+}
+
+

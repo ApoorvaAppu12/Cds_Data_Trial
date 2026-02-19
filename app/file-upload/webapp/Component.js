@@ -3,7 +3,7 @@ sap.ui.define(
     function (Component) {
         "use strict";
 
-        return Component.extend("myspace.project1.Component", {
+        return Component.extend("myspace.fileupload.Component", {
             metadata: {
                 manifest: "json"
             }

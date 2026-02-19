@@ -10,7 +10,8 @@ sap.ui.define([
         opaTest("Start application", function (Given, When, Then) {
             Given.iStartMyApp();
 
-            Then.onTheEmployeeList.iSeeThisPage();
+            Then.onTheFilesList.iSeeThisPage();
+            Then.onTheFilesList.onTable().iCheckColumns(4, {"fileName":{"header":"fileName"},"fileType":{"header":"fileType"},"content":{"header":"content"},"ID":{"header":"ID"}});
 
         });
 
@@ -18,12 +19,12 @@ sap.ui.define([
         opaTest("Navigate to ObjectPage", function (Given, When, Then) {
             // Note: this test will fail if the ListReport page doesn't show any data
             
-            When.onTheEmployeeList.onFilterBar().iExecuteSearch();
+            When.onTheFilesList.onFilterBar().iExecuteSearch();
             
-            Then.onTheEmployeeList.onTable().iCheckRows();
+            Then.onTheFilesList.onTable().iCheckRows();
 
-            When.onTheEmployeeList.onTable().iPressRow(0);
-            Then.onTheEmployeeObjectPage.iSeeThisPage();
+            When.onTheFilesList.onTable().iPressRow(0);
+            Then.onTheFilesObjectPage.iSeeThisPage();
 
         });
 
